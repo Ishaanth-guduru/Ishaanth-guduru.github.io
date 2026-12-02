@@ -18,27 +18,41 @@
       <h1 style="text-align:center">Projects</h1>
       <h2>Autonomous Course-Navigating Robot</h2>
       <img src="robo.jpeg" alt="Autonomous Course-Navigating Robot" style="max-width:100%">
-      <img src="code1.jpeg" alt="Autonomous Course-Navigating Robot" style="max-width:100%">
-      <img src="code2.jpeg" alt="Autonomous Course-Navigating Robot" style="max-width:100%">
-      <img src="code3.jpeg" alt="Autonomous Course-Navigating Robot" style="max-width:100%">
-      <img src="code4.jpeg" alt="Autonomous Course-Navigating Robot" style="max-width:100%">
-      <img src="code5.jpeg" alt="Autonomous Course-Navigating Robot" style="max-width:100%">
-      <img src="code6.jpeg" alt="Autonomous Course-Navigating Robot" style="max-width:100%">
-      <img src="code7.jpeg" alt="Autonomous Course-Navigating Robot" style="max-width:100%">
+      <p>
+        <a href="https://github.com/Ishaanth-guduru/course-navigating-robot" target="_blank" rel="noopener"
+           style="display:inline-block;padding:10px 18px;background:#2b3470;color:#fff;border-radius:8px;text-decoration:none;font-weight:bold;">
+          View the full code on GitHub &rarr;
+        </a>
+      </p>
       <h3>The Problem</h3>
-      <p>Building a robot that drives itself through a course sounds simple, but real mtoros never behce identically. Small differences between wheels, surface friction, and battery voltsge cause a differntial-drive robot to drift off its intended path, and those erros compound over distance. The challenge was to design and build a roboto that could navigate a course autonomously with consistent precision while also picking up and manipulating objects along the way. That meant solving two problems at once: accurate motion control and reliable mechanical handling, all on a compact embedded platform with limited processingpower and no human input once it started.</p>
+      <p>Building a robot that drives itself through a course sounds simple, but real motors never behave identically. Small differences between wheels, surface friction, and battery voltage cause a differential-drive robot to drift off its intended path, and those errors compound over distance. The challenge was to design and build a robot that could navigate a course autonomously with consistent precision while also picking up and manipulating objects along the way. That meant solving two problems at once: accurate motion control and reliable mechanical handling, all on a compact embedded platform with limited processing power and no human input once it started.</p>
       <h3>The Process</h3>
-      <p>I built the robot around an Arduino Nano 33 BLE and a differential-drive chassis. To fix drift, I implemented a PID control loop that used encoder readings for distance and gyroscope data for heading, then repeatedly tuned the constants through test runs until robot tracked straight lines and turns accurately. I designed and integrated a gripper/claw mechanism so it could grab objects mid-course, coordinating it with the navigation code. An OLED display showered real-time sensor values and system states, which made debugging much faster. I worked iteratively, testing each subsystem on its own before combining them. </p>
+      <p>I built the robot around an Arduino Nano 33 BLE and a differential-drive chassis. To fix drift, I implemented a PID control loop that used encoder readings for distance and gyroscope data for heading, then repeatedly tuned the constants through test runs until the robot tracked straight lines and turns accurately. I designed and integrated a gripper/claw mechanism so it could grab objects mid-course, coordinating it with the navigation code. An OLED display showed real-time sensor values and system states, which made debugging much faster. I worked iteratively, testing each subsystem on its own before combining them.</p>
       <h3>The Outcome</h3>
-      <p>The finished robot navigated the course autonomously, using PID control with encoder and gyroscope feedback to hold its heading and correct drfit. I placed top 5 at state Science Olympiad Competition suing this robot. The gripper picked up and handled objects along the route without any human input. Through this project, I learned how much tuning and testing seperate a design that works on paper from one thst works in practice. I also learned to build and verify each subsystem on its own before integrating them, and to use live debugging feedback to find problems quickly. </p>
+      <p>The finished robot navigated the course autonomously, using PID control with encoder and gyroscope feedback to hold its heading and correct drift. I placed top 5 at the state Science Olympiad Competition using this robot. The gripper picked up and handled objects along the route without any human input. Through this project, I learned how much tuning and testing separate a design that works on paper from one that works in practice. I also learned to build and verify each subsystem on its own before integrating them, and to use live debugging feedback to find problems quickly.</p>
+
       <h2>Discovery Project</h2>
       <img src="discovery.jpg" alt="Discovery Project" style="max-width:100%">
       <h3>The Problem</h3>
-      <p>Guitar distortion pedals are everywhere, but most commerical ones are fixed designs: the tone is locked in by component values I can't see or change. I wanted to understand waht acutally creates distortion. and how circuit choices shape the sound. My challenge is to design and build a custom distoriton pedal fromscratch that clips a guitar signal in a pleasing way while giving the player real control pver tone and gain. This project applies the analog circuit concepts such as op-amps, diodes, filters, and frequency responses, to a real, aduible product, rather than just textbook problems.</p>
+      <p>Guitar distortion pedals are everywhere, but most commercial ones are fixed designs: the tone is locked in by component values I can't see or change. I wanted to understand what actually creates distortion and how circuit choices shape the sound. My challenge is to design and build a custom distortion pedal from scratch that clips a guitar signal in a pleasing way while giving the player real control over tone and gain. This project applies analog circuit concepts such as op-amps, diodes, filters, and frequency responses to a real, audible product, rather than just textbook problems.</p>
       <h3>The Process</h3>
-      <p>I'll start by studying classic pedal corcuits, including the Boss DS-1 I partially replicated before, to understand the gain stage, clipping stage, and tone control. Next I'll design my own version in LTSpice, simulating how different op-amps, diode pairs, and filter values change the waveform and frequency response. Once the simulation looks right, I'll prototype on a breadboard and test it with a real guitar, adjusting components by ear and by oscilloscope. Finally, I'll lay out a PCB in KiCad, assemble it, and fit it in an enclosure with gain, tone, and volume knobs. I'll document each step with photos and measurements. </p>
+      <p>I'll start by studying classic pedal circuits, including the Boss DS-1 I partially replicated before, to understand the gain stage, clipping stage, and tone control. Next I'll design my own version in LTSpice, simulating how different op-amps, diode pairs, and filter values change the waveform and frequency response. Once the simulation looks right, I'll prototype on a breadboard and test it with a real guitar, adjusting components by ear and by oscilloscope. Finally, I'll lay out a PCB in KiCad, assemble it, and fit it in an enclosure with gain, tone, and volume knobs. I'll document each step with photos and measurements.</p>
       <h3>The Outcome</h3>
-      <p> Currently, I am working on creating the circuit and understNding specific compoennts, but once I've completed it all I will be updating the outcome portion and add images. </p>
+      <p>Currently, I am working on creating the circuit and understanding specific components, but once I've completed it all I will be updating the outcome portion and adding images.</p>
+      <h3>Demo Video</h3>
+      <video controls playsinline preload="metadata" style="max-width:100%">
+        <source src="discovery.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+
+      <!-- YouTube alternative (unlisted video): delete the <video> block above and use this instead.
+           Replace VIDEO_ID with the part after v= in your YouTube link.
+      <div style="position:relative;padding-bottom:56.25%;height:0;">
+        <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Discovery Project demo"
+                style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
+                allowfullscreen></iframe>
+      </div>
+      -->
     </div>
   </div>
 </div></body></html>
