@@ -17,7 +17,7 @@
     <div style="text-align:left">
       <h1 style="text-align:center">Projects</h1>
       <h2>Autonomous Course-Navigating Robot</h2>
-      <img src="robo.jpeg" alt="Autonomous Course-Navigating Robot" style="max-width:100%">
+      <img src="robo.jpeg" alt="Autonomous Course-Navigating Robot" style="max-width:50%">
       <p>
         <a href="https://github.com/Ishaanth-guduru/course-navigating-robot" target="_blank" rel="noopener"
            style="display:inline-block;padding:10px 18px;background:#2b3470;color:#fff;border-radius:8px;text-decoration:none;font-weight:bold;">
@@ -32,18 +32,18 @@
       <p>The finished robot navigated the course autonomously, using PID control with encoder and gyroscope feedback to hold its heading and correct drift. I placed top 5 at the state Science Olympiad Competition using this robot. The gripper picked up and handled objects along the route without any human input. Through this project, I learned how much tuning and testing separate a design that works on paper from one that works in practice. I also learned to build and verify each subsystem on its own before integrating them, and to use live debugging feedback to find problems quickly.</p>
 
       <h2>Discovery Project</h2>
-      <img src="discovery.jpg" alt="Discovery Project" style="max-width:100%">
+      <img src="discovery.jpg" alt="Discovery Project" style="max-width:50%">
       <h3>The Problem</h3>
       <p>Guitar distortion pedals are everywhere, but most commercial ones are fixed designs: the tone is locked in by component values I can't see or change. I wanted to understand what actually creates distortion and how circuit choices shape the sound. My challenge is to build a working distortion pedal that clips a guitar signal in a pleasing way, with a volume control for the player, and to understand every component in it. This project applies analog circuit concepts such as transistor amplification, diodes, capacitors, filters, and frequency response to a real, audible product, rather than just textbook problems.</p>
       <h3>The Process</h3>
-      <img src="IMG_0391.jpeg" alt="Distortion pedal schematic" style="max-width:100%">
+      <img src="IMG_0391.jpeg" alt="Distortion pedal schematic" style="max-width:50%">
       <p>I started by learning the basics of the components that shape a guitar signal. A transistor is an amplifier: a small current into the base controls a much larger current through the collector, so a tiny guitar signal comes out much bigger (and inverted). If the signal is pushed hard enough, the transistor runs out of room to swing and the tops and bottoms of the wave get flattened, which is clipping. A diode only conducts once the voltage across it reaches its forward voltage (about 0.7 V for silicon), and a Zener diode also conducts in reverse once it reaches its breakdown voltage, so diodes can limit a signal at fixed levels. Capacitors block DC but pass AC, so they work as coupling parts between stages, and paired with a resistor they form an RC filter whose cutoff frequency (1/(2πRC)) decides which frequencies get through. The flattened peaks create extra harmonics, which is the crunchy sound of distortion.</p>
       <p>I then followed a single-transistor distortion circuit and worked out what each part does. C1 (10 nF) is a coupling capacitor that blocks DC from the guitar input, and R1 (5.6 kΩ) with C2 (1 nF) forms a low-pass filter with a cutoff near 28 kHz, which removes radio-frequency noise before the signal reaches the transistor. Q1, a BC547 NPN transistor, is the gain stage, with R2 (100 kΩ) as its collector resistor. D1, a 2.7 V Zener diode connected between the collector and base, feeds the output back to the input and limits how far the signal can swing, clipping the two halves of the wave at different levels. C3 (100 nF) couples the output to POT1, a 100 kΩ audio-taper potentiometer that works as the volume control. For power, D2 (a BAT43 Schottky diode) protects against a reversed 9 V battery, and C4 (100 µF) smooths the supply.</p>
       <p>Next, I plan to test the circuit with a guitar and an oscilloscope, trying different component values to see how they change the sound, and then fit it in an enclosure with a volume knob. I'll document each step with photos and measurements.</p>
       <h3>The Outcome</h3>
       <p>Currently, I am working on creating the circuit and understanding specific components, but once I've completed it all I will be updating the outcome portion and adding images.</p>
       <h3>Demo Video</h3>
-      <video controls playsinline preload="metadata" style="max-width:100%">
+      <video controls playsinline preload="metadata" style="max-width:50%">
         <source src="discovery.mp4" type="video/mp4">
         Your browser does not support the video tag.
       </video>
